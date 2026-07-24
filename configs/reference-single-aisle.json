@@ -1,0 +1,66 @@
+{
+  "aircraft": {
+    "name": "Reference Single-Aisle Transport",
+    "wing_area_m2": 124.6,
+    "aspect_ratio": 9.4,
+    "oswald_efficiency": 0.81,
+    "cd0": 0.0205,
+    "cl_max_clean": 1.5,
+    "cl_max_takeoff": 2.05,
+    "cl_max_landing": 2.45,
+    "max_thrust_n": 242000.0,
+    "rolling_friction_coefficient": 0.025,
+    "braking_friction_coefficient": 0.35
+  },
+  "masses": {
+    "maximum_takeoff_mass_kg": 79000.0,
+    "maximum_landing_mass_kg": 66300.0,
+    "operating_empty_mass_kg": 44500.0,
+    "payload_kg": 17000.0,
+    "fuel_mass_kg": 14500.0
+  },
+  "mission": {
+    "cruise_range_km": 3500.0,
+    "cruise_speed_m_s": 230.0,
+    "cruise_lift_to_drag": 17.0,
+    "tsfc_kg_per_n_s": 1.65e-05,
+    "taxi_fuel_kg": 200.0,
+    "climb_fuel_fraction": 0.018,
+    "descent_fuel_fraction": 0.003,
+    "reserve_loiter_min": 30.0
+  },
+  "mass_items": [
+    {
+      "name": "Operating empty aircraft",
+      "mass_kg": 44500.0,
+      "arm_m": 16.7
+    },
+    {
+      "name": "Payload",
+      "mass_kg": 17000.0,
+      "arm_m": 17.0
+    },
+    {
+      "name": "Fuel",
+      "mass_kg": 14500.0,
+      "arm_m": 16.9
+    }
+  ],
+  "cg_envelope": [
+    {
+      "mass_kg": 60000.0,
+      "forward_limit_m": 16.2,
+      "aft_limit_m": 17.5
+    },
+    {
+      "mass_kg": 70000.0,
+      "forward_limit_m": 16.3,
+      "aft_limit_m": 17.4
+    },
+    {
+      "mass_kg": 80000.0,
+      "forward_limit_m": 16.5,
+      "aft_limit_m": 17.3
+    }
+  ]
+}

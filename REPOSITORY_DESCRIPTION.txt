@@ -1,0 +1,1 @@
+Python toolkit for aircraft performance, mission analysis, ISA modelling, runway estimates and mass-and-CG validation.

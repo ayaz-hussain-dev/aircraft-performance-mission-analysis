@@ -1,0 +1,7 @@
+1. Extract this ZIP.
+2. In GitHub Desktop choose File -> Add Local Repository.
+3. Select the aircraft-performance-mission-analysis folder itself.
+4. The correct folder immediately contains README.md, pyproject.toml, src, tests and configs.
+5. Choose "Create a repository here" if prompted.
+6. Use the description from REPOSITORY_DESCRIPTION.txt.
+7. Commit the files and publish the repository publicly.

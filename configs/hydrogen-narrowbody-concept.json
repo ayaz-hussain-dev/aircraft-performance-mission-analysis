@@ -1,0 +1,66 @@
+{
+  "aircraft": {
+    "name": "Hydrogen Narrow-Body Concept",
+    "wing_area_m2": 127.0,
+    "aspect_ratio": 9.5,
+    "oswald_efficiency": 0.82,
+    "cd0": 0.021,
+    "cl_max_clean": 1.45,
+    "cl_max_takeoff": 2.0,
+    "cl_max_landing": 2.4,
+    "max_thrust_n": 294560.0,
+    "rolling_friction_coefficient": 0.025,
+    "braking_friction_coefficient": 0.35
+  },
+  "masses": {
+    "maximum_takeoff_mass_kg": 88515.0,
+    "maximum_landing_mass_kg": 81600.0,
+    "operating_empty_mass_kg": 61600.0,
+    "payload_kg": 18200.0,
+    "fuel_mass_kg": 8715.0
+  },
+  "mission": {
+    "cruise_range_km": 2400.0,
+    "cruise_speed_m_s": 230.0,
+    "cruise_lift_to_drag": 16.5,
+    "tsfc_kg_per_n_s": 1.2e-05,
+    "taxi_fuel_kg": 120.0,
+    "climb_fuel_fraction": 0.012,
+    "descent_fuel_fraction": 0.0025,
+    "reserve_loiter_min": 30.0
+  },
+  "mass_items": [
+    {
+      "name": "Operating empty aircraft",
+      "mass_kg": 61600.0,
+      "arm_m": 22.4
+    },
+    {
+      "name": "Payload",
+      "mass_kg": 18200.0,
+      "arm_m": 22.0
+    },
+    {
+      "name": "Hydrogen fuel",
+      "mass_kg": 8715.0,
+      "arm_m": 24.0
+    }
+  ],
+  "cg_envelope": [
+    {
+      "mass_kg": 70000.0,
+      "forward_limit_m": 21.2,
+      "aft_limit_m": 24.2
+    },
+    {
+      "mass_kg": 82000.0,
+      "forward_limit_m": 21.5,
+      "aft_limit_m": 24.0
+    },
+    {
+      "mass_kg": 90000.0,
+      "forward_limit_m": 21.8,
+      "aft_limit_m": 23.8
+    }
+  ]
+}
